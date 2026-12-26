@@ -2,8 +2,7 @@ cask "xvp" do
   version "0.1.0"
   sha256 "718c8ea23c2fb13b7bb68af6c90566b4830bbe38f73a05385ccbe683e5338ae1"
 
-  url "https://github.com/xvpfoundation/xvp/releases/download/v#{version}/XVP-macOS.dmg",
-      verified: "github.com/xvpfoundation/xvp/"
+  url "https://github.com/xvpfoundation/xvp/releases/download/v#{version}/XVP-macOS.dmg"
   name "XVP"
   desc "Video player"
   homepage "https://xvpfoundation.com/platforms/macos/"
