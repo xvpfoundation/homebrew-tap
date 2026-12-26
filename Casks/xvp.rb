@@ -1,6 +1,6 @@
 cask "xvp" do
-  version "0.1.0"
-  sha256 "718c8ea23c2fb13b7bb68af6c90566b4830bbe38f73a05385ccbe683e5338ae1"
+  version "0.1.1"
+  sha256 "762716f235f86d7b7ec267db45b2ff8bd1327f11efe77c4adca338ac364c739d"
 
   url "https://github.com/xvpfoundation/xvp/releases/download/v#{version}/XVP-macOS.dmg"
   name "XVP"
